@@ -5,7 +5,7 @@ A simple port of YouTube and YouTube Music icons from [anddea/revanced-patches](
 
 ## How to Use
 
-1. Download a zip file of the icon set you want from [the latest release page](https://github.com/qyurila/rvx-icons-for-morphe/releases/latest) and extract it.
+1. Download a zip file of the icon set you want from [the latest release page](https://github.com/hajoonkim/rvx-icons-afn-for-morphe/releases/tag/1.0.0) and extract it.
 2. Open the Morphe Manager and go to Advanced tab in Settings.
 3. Go to YouTube **Custom branding** menu under the Patch options section and select `<ext_path>/youtube/launcher`.
 4. Go to **Custom header logo** menu (right below the Custom branding) and select `premium` or `default` inside of `<ext_path>/youtube/header`.
