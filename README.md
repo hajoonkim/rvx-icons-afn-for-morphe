@@ -33,6 +33,3 @@ Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/
 <b>AFN Red</b> <br>
 Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>, <a href="https://github.com/hdd45">hdd</a>
 <br><br>
-<img align="left" src="https://github.com/user-attachments/assets/0867b9ad-30e0-4140-9833-f119dbe48a25" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/7d71e1f4-614c-47e7-be96-ccef5cb8d3a2" width="50"> 
-
