@@ -16,7 +16,10 @@ You need to go to Morphe Settings -> General -> Header Logo and select `Custom` 
 
 ## Custom branding icons
 
-> This list is directly copied from https://github.com/anddea/revanced-patches/wiki/Icons
+>The original icon list was copied by qyurila from:
+https://github.com/anddea/revanced-patches/wiki/Icons
+
+This project is based on qyurila's work and includes additional modifications and notification icon resources.
 
 YouTube (left) and YT Music (right)
 
